@@ -1,0 +1,9 @@
+CHUNK_SIZE = 1000    #切片尺寸
+CHUNK_OVERLAP = 150  #重疊尺寸
+DEDUP_SIM_THRESHOLD = 0.92 #重複資料閾值
+MAX_SNIPPETS_PER_NODE = 6  
+SNIPPET_MAX_CHARS = 120
+MODEL_ID_DEFAULT = "gpt-4o-mini"
+EDGE_MAX_SNIPPETS = 5       # 每條邊最多取幾段原文片段
+EDGE_WINDOW = 120           # 視窗共現掃描範圍（字元）
+EDGE_SNIPPET_MAX_CHARS = 120# 每段片段最長字數

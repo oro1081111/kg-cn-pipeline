@@ -1,0 +1,19 @@
+{
+    "name": "MergedEdge",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 12 },
+        "alt_labels": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 12 },
+          "maxItems": 5
+        },
+        "detail": { "type": "string", "minLength": 8, "maxLength": 400 }
+      },
+      "required": ["label", "alt_labels", "detail"],
+      "additionalProperties": false
+    }
+  }
+  

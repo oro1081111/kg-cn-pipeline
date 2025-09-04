@@ -1,0 +1,25 @@
+{
+    "name": "Triples",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "triples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "head": { "type": "string", "minLength": 1, "maxLength": 120 },
+              "relation": { "type": "string", "minLength": 1, "maxLength": 24 },
+              "tail": { "type": "string", "minLength": 1, "maxLength": 120 }
+            },
+            "required": ["head", "relation", "tail"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["triples"],
+      "additionalProperties": false
+    }
+  }
+  
